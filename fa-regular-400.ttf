@@ -1,0 +1,14 @@
+@font-face {
+    font-family: 'BlocParty Outline';
+    font-style: normal;
+    font-weight: 400;
+    src: local('BlocParty Outline'), url("../../assets/font/BlocpartyOutlineRegular-4Bexl.woff") format('woff');
+}
+@font-face {
+    font-family: 'BlocParty';
+    font-style: normal;
+    font-weight: 400;
+    src: local('BlocParty'), url("../../assets/font/BlocpartyRegular-0WGEP.woff") format('woff');
+}
+
+
